@@ -147,7 +147,7 @@
 
 **Рекомендації:** не розкривати внутрішні доменні імена у публічному коді; використовувати коректну конфігурацію віртуальних хостів з автентифікацією.
 
-**Посилання:** CWE-200 (Exposure of Sensitive Information), OWASP Top 10 A05:2021 https://cwe.mitre.org/data/definitions/200.html
+**Посилання:** [CWE-200](https://cwe.mitre.org/data/definitions/200.html) (Exposure of Sensitive Information), [OWASP Top 10 A05:2021](https://owasp.org/Top10/A05_2021-Security_Misconfiguration/)
 
 ---
 
@@ -171,7 +171,7 @@
 
 **Рекомендації:** вимкнути індексацію (`Options -Indexes` для Apache); не зберігати чутливі файли у веб-корені.
 
-**Посилання:** CWE-548 (Exposure of Information Through Directory Listing), OWASP Top 10 A05:2021
+**Посилання:** [CWE-548](https://cwe.mitre.org/data/definitions/548.html) (Exposure of Information Through Directory Listing), [OWASP Top 10 A05:2021](https://owasp.org/Top10/A05_2021-Security_Misconfiguration/)
 
 ---
 
@@ -196,7 +196,7 @@
 
 **Рекомендації:** не зберігати чутливі шляхи у `robots.txt`; захищати приватні ресурси автентифікацією, а не приховуванням.
 
-**Посилання:** CWE-200, CWE-651, OWASP Top 10 A05:2021
+**Посилання:** [CWE-200](https://cwe.mitre.org/data/definitions/200.html), [CWE-651](https://cwe.mitre.org/data/definitions/651.html), [OWASP Top 10 A05:2021](https://owasp.org/Top10/A05_2021-Security_Misconfiguration/)
 
 ---
 
@@ -220,7 +220,7 @@
 
 **Рекомендації:** не зберігати паролі у відкритому вигляді; застосовувати стійкі алгоритми (bcrypt, Argon2); тримати секрети поза веб-коренем.
 
-**Посилання:** CWE-256, CWE-312 (Cleartext Storage), OWASP Top 10 A02:2021
+**Посилання:** [CWE-256](https://cwe.mitre.org/data/definitions/256.html), [CWE-312](https://cwe.mitre.org/data/definitions/312.html) (Cleartext Storage), [OWASP Top 10 A02:2021](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/)
 
 ---
 
@@ -245,7 +245,7 @@
 
 **Рекомендації:** унікальні стійкі паролі для кожного облікового запису; окремий, значно складніший пароль для адміністративного доступу; впровадити парольну політику.
 
-**Посилання:** CWE-521 (Weak Password Requirements), CWE-262, OWASP Top 10 A07:2021
+**Посилання:** [CWE-521](https://cwe.mitre.org/data/definitions/521.html) (Weak Password Requirements), [CWE-262](https://cwe.mitre.org/data/definitions/262.html), [OWASP Top 10 A07:2021](https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/)
 
 ---
 
@@ -269,7 +269,7 @@
 
 **Рекомендації:** `fail2ban` або rate-limiting; двофакторна автентифікація; автентифікація за ключами з вимкненим входом за паролем.
 
-**Посилання:** CWE-307 (Improper Restriction of Excessive Authentication Attempts), OWASP Top 10 A07:2021
+**Посилання:** [CWE-307](https://cwe.mitre.org/data/definitions/307.html) (Improper Restriction of Excessive Authentication Attempts), [OWASP Top 10 A07:2021](https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/)
 
 ---
 
@@ -293,7 +293,7 @@
 
 **Рекомендації:** мінімізувати права у `sudoers` (конкретні команди замість повного доступу); заборонити прямий root; розділити адміністративні та користувацькі ролі.
 
-**Посилання:** CWE-250, CWE-269 (Improper Privilege Management), OWASP Top 10 A01:2021
+**Посилання:** [CWE-250](https://cwe.mitre.org/data/definitions/250.html), [CWE-269](https://cwe.mitre.org/data/definitions/269.html) (Improper Privilege Management), [OWASP Top 10 A01:2021](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
 
 ---
 
@@ -318,7 +318,7 @@
 
 **Рекомендації:** видаляти службову інформацію, коментарі та тестові файли перед розгортанням; проводити контроль вмісту публічних ресурсів.
 
-**Посилання:** CWE-540 (Information Exposure Through Source Code), CWE-200, OWASP Top 10 A09:2021
+**Посилання:** [CWE-540](https://cwe.mitre.org/data/definitions/540.html) (Information Exposure Through Source Code), [CWE-200](https://cwe.mitre.org/data/definitions/200.html), [OWASP Top 10 A09:2021](https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/)
 
 ## Рекомендації та план усунення
 
